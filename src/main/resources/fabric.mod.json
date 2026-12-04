@@ -1,0 +1,29 @@
+{
+	"schemaVersion": 1,
+	"id": "mute-everything",
+	"version": "${version}",
+	"name": "Mute Everything",
+	"description": "Simply lets you mute the game with a single click.",
+	"authors": [
+		"Matthew"
+	],
+	"contact": {
+		"homepage": "https://github.com/PeakDominance/MuteEverything",
+		"email": "peakdominance1@gmail.com"
+	},
+	"license": "MIT",
+	"icon": "assets/mute-everything/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"me.peakdominance.MuteEverything"
+		]
+	},
+	"mixins": [],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.21.4",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
